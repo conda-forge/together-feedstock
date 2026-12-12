@@ -1,6 +1,6 @@
 context:
   name: together
-  version: "3.6.0"
+  version: "3.7.0"
 
 package:
   name: ${{ name|lower }}
@@ -8,7 +8,7 @@ package:
 
 source:
   url: https://pypi.org/packages/source/${{ name[0] }}/${{ name }}/${{ name }}-${{ version }}.tar.gz
-  sha256: b0b4ed762db529af9e0107909ab34670711fbbb11a19af1938495f5ca187c28e
+  sha256: f0fd957320d30cfe3b30badbad38eeb68a37c75e5446164b2c6736da079125ce
 
 build:
   number: 0
